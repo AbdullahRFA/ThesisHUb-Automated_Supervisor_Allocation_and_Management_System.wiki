@@ -1,4 +1,4 @@
-# Project Title:
+# 1. Project Title:
 **ThesisHub: Automated Thesis Supervision Allocation & Management System**
 
 ## Team Members:
@@ -7,7 +7,7 @@
 - **Shah Sultan** (ID: 379)  
 - **Tawhidul Islam** (ID: 395)
 
-## Project Overview
+## 2. Project Overview
 
 **ThesisHub** is an intelligent, web-based system developed to streamline and automate the process of thesis supervision allocation and management in academic institutions. It addresses the inefficiencies of manual allocation by intelligently matching students with supervisors based on predefined criteria such as research interests, availability, and workload balance.
 
@@ -15,17 +15,11 @@ The system is designed to reduce administrative burden, minimize mismatches, and
 
 
 
-# 📘 ThesisHub – Project Flow Documentation
-
-## 📖 Overview
-**ThesisHub** is a web-based system to automate the **thesis supervision allocation process** in the CSE department.  
-It digitizes group formation, teacher preference selection, supervisor allocation, task assignment, and evaluation.
-
----
+# 3. 📘 ThesisHub – Project Flow Documentation
 
 ## 🏠 Project Flow Screens & Navigation
 
-### 1. Landing Screen
+### 3.1 Landing Screen
 - Project Title: **ThesisHub**
 - Buttons: `Login`, `Register`
 
@@ -35,7 +29,7 @@ It digitizes group formation, teacher preference selection, supervisor allocatio
 
 ---
 
-### 2. Authentication Screens
+### 3.2. Authentication Screens
 - **Login Screen**
   - Inputs: User ID, Password
   - Redirects to dashboard based on role
@@ -46,7 +40,7 @@ It digitizes group formation, teacher preference selection, supervisor allocatio
 
 ---
 
-### 3. Student Flow
+### 3.3 Student Flow
 
 #### Student Dashboard
 - Menu Options:
@@ -56,7 +50,7 @@ It digitizes group formation, teacher preference selection, supervisor allocatio
   - `Tasks`
   - `Notifications`
 
-#### Student Screens
+#### 3.4 Student Screens
 1. **Group Management** – create/join group
 2. **Preference Submission** – rank teachers
 3. **My Supervisor** – view assigned teacher
@@ -65,7 +59,7 @@ It digitizes group formation, teacher preference selection, supervisor allocatio
 
 ---
 
-### 4. Teacher Flow
+### 3.5 Teacher Flow
 
 #### Teacher Dashboard
 - Menu Options:
@@ -75,7 +69,7 @@ It digitizes group formation, teacher preference selection, supervisor allocatio
   - `Final Marks`
   - `Notifications`
 
-#### Teacher Screens
+#### 3.6 Teacher Screens
 1. **My Groups** – view assigned groups
 2. **Assign Tasks** – create/edit tasks
 3. **Evaluate Tasks** – review student work
@@ -84,7 +78,7 @@ It digitizes group formation, teacher preference selection, supervisor allocatio
 
 ---
 
-### 5. Chairman Flow (Admin)
+### 3.7. Chairman Flow (Admin)
 
 #### Chairman Dashboard
 - Menu Options:
@@ -95,7 +89,7 @@ It digitizes group formation, teacher preference selection, supervisor allocatio
   - `Reports`
   - `Notifications`
 
-#### Chairman Screens
+#### 3.8 Chairman Screens
 1. **View Groups** – group details with CGPA
 2. **Sort Groups** – auto-sort by CGPA
 3. **Supervisor Allocation** – assign teachers (max 2 groups per teacher)
@@ -105,7 +99,7 @@ It digitizes group formation, teacher preference selection, supervisor allocatio
 
 ---
 
-### 6. Common Screens
+### 3.9. Common Screens
 - **Profile Screen** – edit details
 - **Notifications** – alerts & updates
 - **Logout** – return to landing screen
