@@ -123,7 +123,7 @@ ThesisHub is a smart, centralized system designed to streamline the thesis super
 ## 🏠 Homepage
 ![Homepage Screen](/Resourch/images/telegram-cloud-photo-size-5-6134355442617402877-y.jpg "Homepage")
 
-
+![Homepage Screen](./images/Screenshot-2025-03-02-140606.png "Homepage")
 
 
 # **4. User Interface**
