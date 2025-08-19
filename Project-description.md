@@ -167,14 +167,14 @@ The system will have three main user roles — **Student, Teacher, Chairman (Adm
 - **Visuals**: Tabular format for clarity.
 
 ---
-# ThesisHUb-Automated_Supervisor_Allocation_and_Management_System# Usage
+# Usages Description
 
 ThesisHub supports several core usage flows for Students, Teachers, and the Chairman. Each role interacts with the system differently. Below are the main interactions:
 
 ---
 
 ## 👩‍🎓 Student Usage
-![Student Flow](../images/student_flow.png)
+![Student Flow](/Resourch/images/Student.png)
 
 ### 1. Group Formation
 - **Action**: A student selects classmates and forms a group.  
@@ -191,7 +191,7 @@ ThesisHub supports several core usage flows for Students, Teachers, and the Chai
 ---
 
 ## 👨‍🏫 Teacher Usage
-![Teacher Flow](../images/teacher_flow.png)
+![Teacher Flow](/Resourch/images/Teacher.png)
 
 ### 1. Viewing Assigned Groups
 - **Action**: A teacher logs in and checks the list of groups assigned to them.  
@@ -207,7 +207,7 @@ ThesisHub supports several core usage flows for Students, Teachers, and the Chai
 ---
 
 ## 👨‍💼 Chairman Usage
-![Chairman Flow](../images/chairman_flow.png)
+![Chairman Flow](/Resourch/images/Chairman.png)
 
 ### 1. Viewing Groups & Preferences
 - **Action**: Chairman views all student groups with CGPA and preferred teachers.  
