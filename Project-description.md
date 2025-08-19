@@ -9,9 +9,21 @@
 
 ## Project Overview
 
-**ThesisHub** is an intelligent, web-based system developed to streamline and automate the process of thesis supervision allocation and management in academic institutions. It addresses the inefficiencies of manual allocation by intelligently matching students with supervisors based on predefined criteria such as research interests, availability, and workload balance.
+## Short Description
+ThesisHub is a smart, centralized system designed to streamline the thesis supervision process in academic institutions. It automates the allocation of supervisors to students based on research interests, availability, and expertise, while also managing progress tracking, communication, and deadlines. This reduces administrative overhead and enhances transparency and efficiency for both students and faculty.
 
-The system is designed to reduce administrative burden, minimize mismatches, and enhance transparency, communication, and overall efficiency throughout the thesis lifecycle — from supervisor assignment to project completion.
+## Target Platform
+- Web-based application (desktop-first, responsive for mobile and tablets)
+
+## Visual Style
+- Clean, modern UI with academic and professional tones  
+- Minimalist design with a soft neutral color palette (e.g., white, navy blue, grey)  
+- Intuitive dashboards and data-driven visuals (charts, timelines)
+
+## Audio Style
+- Minimal or optional audio  
+- Light notification sounds for deadlines, messages, and task updates  
+- Professional and non-intrusive audio environment to maintain focus
 
 
 
