@@ -167,3 +167,55 @@ The system will have three main user roles — **Student, Teacher, Chairman (Adm
 - **Visuals**: Tabular format for clarity.
 
 ---
+# ThesisHUb-Automated_Supervisor_Allocation_and_Management_System# Usage
+
+ThesisHub supports several core usage flows for Students, Teachers, and the Chairman. Each role interacts with the system differently. Below are the main interactions:
+
+---
+
+## 👩‍🎓 Student Usage
+![Student Flow](../images/student_flow.png)
+
+### 1. Group Formation
+- **Action**: A student selects classmates and forms a group.  
+- **System Flow**: The system records group members, validates eligibility, and assigns a group ID.  
+- **Rules**: Groups must have 2–3 students; duplicate group members are not allowed.  
+- **Outcome**: A valid group is created and saved in the system.  
+
+### 2. Teacher Preference Submission
+- **Action**: The group submits a ranked list of preferred teachers for supervision.  
+- **System Flow**: Preferences are stored, and CGPA data is linked with the group.  
+- **Rules**: Each group must select at least 3 teachers; preferences cannot be changed after deadline.  
+- **Outcome**: Group preferences are queued for allocation.  
+
+---
+
+## 👨‍🏫 Teacher Usage
+![Teacher Flow](../images/teacher_flow.png)
+
+### 1. Viewing Assigned Groups
+- **Action**: A teacher logs in and checks the list of groups assigned to them.  
+- **System Flow**: The system displays group details (members, CGPA, thesis topic).  
+- **Outcome**: Teacher can see all supervised groups.  
+
+### 2. Creating Tasks & Deadlines
+- **Action**: Teacher creates thesis-related tasks (proposal submission, progress reports, final draft).  
+- **System Flow**: The system stores deadlines and notifies students automatically.  
+- **Rules**: Deadlines must be set within the semester duration.  
+- **Outcome**: Students are notified of tasks and progress can be tracked.  
+
+---
+
+## 👨‍💼 Chairman Usage
+![Chairman Flow](../images/chairman_flow.png)
+
+### 1. Viewing Groups & Preferences
+- **Action**: Chairman views all student groups with CGPA and preferred teachers.  
+- **System Flow**: Data is displayed in a consolidated list.  
+- **Outcome**: Chairman has a transparent overview of student requests.  
+
+### 2. Automated Allocation of Supervisors
+- **Action**: Chairman initiates the allocation process.  
+- **System Flow**: The system assigns groups to teachers based on CGPA, preferences, and teacher availability.  
+- **Rules**: Each teacher can supervise a maximum of 2 groups. If conflicts occur, CGPA priority is applied.  
+- **Outcome**: Supervisors are fairly assigned, ensuring balanced workload distribution.  
