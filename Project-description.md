@@ -137,6 +137,8 @@ The system will have three main user roles — **Student, Teacher, Chairman (Adm
 
 ## **4.1 Student UI**
 
+![Login Page](./Resourch/images/wiki_student_ui.webp "Login Page")
+
 ### **Login/Registration Page**
 
 - **Inputs**: Student ID, Password.
