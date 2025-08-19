@@ -12,7 +12,8 @@
 ## Short Description
 ThesisHub is a smart, centralized system designed to streamline the thesis supervision process in academic institutions. It automates the allocation of supervisors to students based on research interests, availability, and expertise, while also managing progress tracking, communication, and deadlines. This reduces administrative overhead and enhances transparency and efficiency for both students and faculty.
 
-![Homepage Screen](/Resourch/khaled/Screenshot%202025-03-02%20140606.png "Homepage")
+
+
 ## Target Platform
 - Web-based application (desktop-first, responsive for mobile and tablets)
 
@@ -123,7 +124,7 @@ ThesisHub is a smart, centralized system designed to streamline the thesis super
 
 ## 🏠 Homepage
 
-![Homepage Screen](./Resourch/images/telegram-cloud-photo-size-5-6134355442617402877-y.jpg "Homepage")
+![Home Screen](./Resourch/images/telegram-cloud-photo-size-5-6134355442617402877-y.jpg "Homepage")
 
 
 
